@@ -1,0 +1,7 @@
+chromadb
+networkx
+streamlit
+gitpython
+PyGithub
+requests
+python-dotenv
